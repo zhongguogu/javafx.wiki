@@ -1,5 +1,6 @@
 https://stackoverflow.com/questions/46498649/add-two-button-in-one-column-and-get-the-click-row-value-javafx
 
+```
  Callback<TableColumn<ProjectProperty, String>, TableCell<ProjectProperty, String>> viewResultFactory
             = //
             new Callback<TableColumn<ProjectProperty, String>, TableCell<ProjectProperty, String>>() {
@@ -41,4 +42,4 @@ https://stackoverflow.com/questions/46498649/add-two-button-in-one-column-and-ge
                     return cell;
                 }
             };
-}
+```
