@@ -1,0 +1,6 @@
+https://stackoverflow.com/questions/38918995/javafx-tableview-populate-cell-with-text-from-multiple-properties
+
+
+beginEndTimeColumn.setCellValueFactory(cell-> Bindings.createStringBinding( ()->cell.getValue().getStartTime()+"\n EndTime: "+cell.getValue().getEndTime()));
+
+beginEndTimeColumn.setCellValueFactory(cell-> new SimpleStringProperty("StartTime: ").concat(cell.getValue().getStartTime()).concat("\n EndTime: ").concat(cell.getValue().getEndTime()));
