@@ -7,17 +7,18 @@
 引用 https://stackoverflow.com/questions/39164050/javafx-8-tabpanes-and-tabs-with-separate-fxml-and-controllers-for-each-tab
 ```
 fxml
-<TabPane fx="ABCcontroller.java">
-   <tabs>
+<AnchorPane fx:controller="ABCcontroller.java">  
+<TabPane  fx:id="tabPane">
+  <tabs>
     <Tab fx:id="fooTab" text="FooTab">
         <fx:include fx:id="fooTabPage" source="fooTabPage.fxml"/>
     </Tab>
     <Tab fx:id="barTab" text="BarTab">
         <fx:include fx:id="barTabPage" source="barTabPage.fxml"/>
     </Tab>
-</tabs>
+ </tabs>
 <TabPane>
-
+</AnchorPane>
 ABCcontroller.java
 
 @FXML private TabPane tabPane;
