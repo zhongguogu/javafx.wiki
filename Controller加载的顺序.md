@@ -1,5 +1,4 @@
-···
- private void shwoDetail(ProjectProperty current) {
+··· private void shwoDetail(ProjectProperty current) {
         Stage newStage  = new Stage();
         try {
             FXMLLoader loader = new FXMLLoader();
