@@ -5,7 +5,7 @@
 
 
 引用 https://stackoverflow.com/questions/39164050/javafx-8-tabpanes-and-tabs-with-separate-fxml-and-controllers-for-each-tab
-···
+```
 fxml
 <TabPane fx="ABCcontroller.java">
    <tabs>
@@ -30,9 +30,8 @@ ABCcontroller.java
 @FXML private Tab barTab;
 // Inject controller
 @FXML private BarTabController barTabPageController;
+```
 
-
-``````
 注意  · <fx:include fx:id="fooTabPage" source="fooTabPage.fxml"/> · 和 ·@FXML private FooTabController fooTabPageController;· 不能写成fx:id="fooTabPageController" 
 
     
