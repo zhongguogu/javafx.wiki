@@ -1,0 +1,4 @@
+存在一个table记录每个project的大概信息，点击某一行的view按钮，需要重新打开一个窗口，展示该project详细信息。
+详细信息页面有多个tab页面，每个tab页面都依赖projectId，需要根据projectId进行查询详细信息。
+1、设计思路
+使用TabPane控件，
