@@ -15,3 +15,5 @@ FXML
 <AnchorPane prefHeight="768.0" prefWidth="1360.0" stylesheets="@../../css/emptyCell.css" xmlns="http://javafx.com/javafx/8.0.121" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ProjectMgtController">
 
 ```
+
+参考 http://fxexperience.com/2011/11/alternate-row-highlighting-in-empty-tableview-and-listview-rows/
